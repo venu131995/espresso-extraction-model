@@ -1,0 +1,28 @@
+{
+  "_source": "Cameron et al. (2020) Matter 2:631-648, doi:10.1016/j.matt.2019.12.019. Figures 4 and 5 (publisher images gr4_lrg.jpg, 373x513 px, and gr5_lrg.jpg, 367x364 px, from cell.com).",
+  "_method": "Marker centres are pixel centroids of connected regions of the marker fill colour, found with an HTML canvas script in the browser (2026-10-30). Axis calibration uses the pixel rows of the major tick marks on the left axis (also found by script). Values are converted to data units in espresso_model.data. Error bars: top/bottom pixel rows of the dark vertical bar through each marker; a bar shorter than the marker (radius ~6.5 px) is hidden behind it and is reported as an upper bound.",
+  "fig4": {
+    "grind_setting": [1.1, 1.3, 1.5, 1.7, 1.9, 2.1, 2.3],
+    "panelA_shot_time": {
+      "tick_rows_px": {"45": 8.0, "20": 160.0},
+      "marker_y_px": [53.54, 64.38, 74.59, 95.42, 107.71, 118.97, 134.39],
+      "errorbar_top_px": [37, 36, 42, 88, 89, 99, 127],
+      "errorbar_bottom_px": [71, 93, 107, 103, 126, 139, 142]
+    },
+    "panelB_EY": {
+      "tick_rows_px": {"23": 229.0, "22": 309.0, "21": 388.0, "20": 468.0},
+      "marker_y_px": [361.82, 312.58, 295.50, 223.72, 265.99, 340.60, 411.94],
+      "errorbar_top_px": [330, 287, 272, 203, 257, 333, 404],
+      "errorbar_bottom_px": [395, 338, 319, 245, 275, 348, 420]
+    },
+    "marker_radius_px": 6.5
+  },
+  "fig5": {
+    "_note": "Figure 5: experimental mean +/- 1 s.d. (grey), homogeneous ('standard flow') model (blue), partially clogged model (orange). Grey markers at GS 1.1-1.5 sit under the orange markers (same centre), so the orange centroids are used for those experimental means. The text's quoted deficits (13.1, 6.1, 2.6 %) are reproduced by these Fig. 5 values, whereas Fig. 4B shows lower EY at GS 1.3 and 1.5; both are kept.",
+    "grind_setting": [1.1, 1.3, 1.5, 1.7, 1.9, 2.1, 2.3],
+    "tick_rows_px": {"24": 75.0, "23": 145.0, "22": 215.0, "21": 285.0},
+    "model_standard_flow_y_px": [36.93, 86.72, 138.98, 168.18, 188.07, 235.00, 319.60],
+    "model_clogged_y_px": [262.00, 189.65, 180.28, null, null, null, null],
+    "experiment_y_px": [262.00, 189.65, 180.28, 140.83, 177.24, 243.75, 307.71]
+  }
+}

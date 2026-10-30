@@ -1,0 +1,529 @@
+{
+  "verification": {
+    "crank_infinite_bath_max_err_N16": 0.003244125006998999,
+    "crank_infinite_bath_observed_order": [
+      2.06,
+      2.01,
+      2.0,
+      2.0
+    ],
+    "crank_finite_bath_max_err_Nr16": 0.0017447520127612526,
+    "crank_finite_bath_observed_order": [
+      0.61,
+      1.93,
+      2.0,
+      1.97
+    ],
+    "time_observed_order": [
+      1.99,
+      1.91,
+      1.25
+    ],
+    "time_err_production_dt_EYpts": 8.078470968087004e-05,
+    "grid_observed_order_joint": [
+      1.93,
+      1.91
+    ],
+    "grid_observed_order_bed_only": [
+      1.38,
+      1.49
+    ],
+    "grid_observed_order_grain_only": [
+      2.06,
+      2.01
+    ],
+    "grid_err_production_EYpts": 0.034,
+    "grid_err_scan_EYpts": 0.085,
+    "darcy_series_rel_err": 0.0,
+    "darcy_flux_continuity_rel_err": 3.686287386450715e-15,
+    "solver_two_path_pressure_rel_err": 6.397604010999202e-12,
+    "solver_stop_volume_rel_err": 0.0,
+    "ldf_minus_resolved_EYpts": {
+      "GS1.1": -0.33,
+      "GS2.3": -1.12,
+      "max_during_shot_GS2.3": 1.37
+    },
+    "solute_mass_balance_max_rel_err_all_runs": 4.954841495683389e-13
+  },
+  "data": {
+    "shot_time_digitised_vs_table_max_s": 0.21,
+    "EY_pixel_resolution_pts": 0.014,
+    "fig4_minus_fig5_EY_at_GS1.3_1.5": [
+      -0.41,
+      -0.33
+    ],
+    "deficits_from_digitised_fig5_percent": [
+      13.1,
+      6.2,
+      2.6
+    ],
+    "experiment_EY_fig5": [
+      21.33,
+      22.36,
+      22.5,
+      23.06,
+      22.54,
+      21.59,
+      20.68
+    ],
+    "experiment_peak_GS": 1.7
+  },
+  "reproduction_of_cameron_model": {
+    "offset_EYpts_negligible_dispersion": [
+      0.33,
+      0.47
+    ],
+    "shape_max_dev_EYpts": 0.08,
+    "offset_EYpts_Deff_1e-6_author_code": [
+      -1.95,
+      -0.85
+    ],
+    "authors_EY_denominator_g": 13.67,
+    "dose_g": 20.0,
+    "denominator_ratio": 0.684,
+    "max_EY_vs_dose_percent": 24.4,
+    "max_EY_authors_normalisation_percent": 35.8,
+    "a1_implied_by_tabulated_BET_um": 49.7
+  },
+  "calibration_dose_consistent": {
+    "Ds_m2_s": 5.626e-10,
+    "Ds_cameron_m2_s": 6.25e-10,
+    "EY_max_percent": 36.7,
+    "rms_fit_EYpts": 0.17,
+    "drop_GS1.7_to_2.3_model_exp": [
+      2.35,
+      2.38
+    ],
+    "overprediction_GS1.1_1.3_1.5_EYpts": [
+      3.6,
+      1.81,
+      0.84
+    ],
+    "EY_max_fixed_30_rms_EYpts": 0.56,
+    "EY_max_fixed_30_drop_EYpts": 0.95,
+    "EY_max_fixed_30_Ds": 3.1e-09,
+    "homogeneous_model_monotonic": true,
+    "TDS_GS1.7_percent": 11.45,
+    "EY_depth_sd_GS1.7_pts": 4.91
+  },
+  "permeability": {
+    "k_eff_m2_range": [
+      3.775e-15,
+      5.919e-15
+    ],
+    "KC_over_measured_a1_12um": [
+      121.0,
+      201.0
+    ],
+    "KC_over_measured_tabulated_BET": [
+      971.0,
+      1311.0
+    ],
+    "KC_equivalent_porosity": [
+      0.033,
+      0.039
+    ],
+    "packing_porosity": 0.1728,
+    "k_eff_ratio_coarsest_finest": 1.57,
+    "KC_ratio_coarsest_finest": 2.59,
+    "viscosity_vogel_vs_kestin_90C_rel": -0.0117
+  },
+  "heterogeneous_flow": {
+    "n_model_curves": 21,
+    "any_interior_peak": false,
+    "theta_lee_closure": 2.9,
+    "uniform": {
+      "EY_GS1.1": 24.97,
+      "EY_GS1.7": 22.95,
+      "EY_GS2.3": 20.63,
+      "argmax_GS": 1.1
+    },
+    "static_2path_d0.02": {
+      "EY_GS1.1": 22.98,
+      "EY_GS1.7": 21.26,
+      "EY_GS2.3": 19.25,
+      "argmax_GS": 1.1
+    },
+    "feedback_rho1400_fixedP_d0.02": {
+      "EY_GS1.1": 21.69,
+      "EY_GS1.7": 20.31,
+      "EY_GS2.3": 18.63,
+      "argmax_GS": 1.1
+    },
+    "feedback_lee_fixedP_d0.02": {
+      "EY_GS1.1": 19.67,
+      "EY_GS1.7": 18.6,
+      "EY_GS2.3": 17.36,
+      "argmax_GS": 1.1
+    },
+    "feedback_lee_fixedflow_d0.02": {
+      "EY_GS1.1": 19.67,
+      "EY_GS1.7": 18.52,
+      "EY_GS2.3": 17.22,
+      "argmax_GS": 1.1
+    },
+    "flow_acceleration_end_over_start_rho1400": 3.42,
+    "flow_acceleration_end_over_start_lee": 17.2,
+    "path_flux_ratio_start_end_lee_d0.02_GS1.1": [
+      2.21,
+      6.92
+    ],
+    "max_path_EY_lee_d0.02_GS1.1": 29.5,
+    "bypass_fraction_needed_percent_fig5": [
+      24.9,
+      14.1,
+      7.2
+    ],
+    "bypass_fraction_needed_percent_fig4": [
+      24.9,
+      16.7,
+      9.6
+    ],
+    "bypass_active_region_EY_fig5": [
+      29.3,
+      27.1,
+      25.5
+    ],
+    "lognormal_EY_loss_GS1.7_pts": {
+      "0.1": 0.11,
+      "0.25": 0.64,
+      "0.5": 2.04,
+      "1.0": 4.94
+    }
+  },
+  "design_espresso": {
+    "baseline": {
+      "EY": 22.89,
+      "TDS": 11.45,
+      "t_shot": 30.5,
+      "EY_depth_sd": 4.91,
+      "EY_inlet": 32.0,
+      "EY_outlet": 16.0
+    },
+    "ranges": {
+      "gs": {
+        "values": [
+          1.1,
+          1.3,
+          1.5,
+          1.7,
+          1.9,
+          2.1,
+          2.3
+        ],
+        "EY": [
+          24.94,
+          24.15,
+          23.33,
+          22.89,
+          22.58,
+          21.85,
+          20.55
+        ],
+        "TDS": [
+          12.47,
+          12.08,
+          11.66,
+          11.45,
+          11.29,
+          10.92,
+          10.27
+        ],
+        "t_shot": [
+          37.6,
+          35.7,
+          33.9,
+          30.5,
+          28.5,
+          26.6,
+          24.0
+        ]
+      },
+      "P_bar": {
+        "values": [
+          3.0,
+          4.5,
+          6.0,
+          7.5,
+          9.0
+        ],
+        "EY": [
+          25.11,
+          23.88,
+          22.89,
+          22.07,
+          21.38
+        ],
+        "TDS": [
+          12.56,
+          11.94,
+          11.45,
+          11.04,
+          10.69
+        ],
+        "t_shot": [
+          61.0,
+          40.7,
+          30.5,
+          24.4,
+          20.3
+        ]
+      },
+      "T_C": {
+        "values": [
+          86.0,
+          89.0,
+          92.0,
+          95.0
+        ],
+        "EY": [
+          22.83,
+          22.86,
+          22.89,
+          22.92
+        ],
+        "TDS": [
+          11.42,
+          11.43,
+          11.45,
+          11.46
+        ],
+        "t_shot": [
+          32.7,
+          31.6,
+          30.5,
+          29.5
+        ]
+      },
+      "dose_g": {
+        "values": [
+          16.0,
+          18.0,
+          20.0,
+          22.0,
+          24.0
+        ],
+        "EY": [
+          23.98,
+          23.52,
+          22.89,
+          22.13,
+          21.27
+        ],
+        "TDS": [
+          9.59,
+          10.58,
+          11.45,
+          12.17,
+          12.76
+        ],
+        "t_shot": [
+          24.4,
+          27.5,
+          30.5,
+          33.6,
+          36.6
+        ]
+      },
+      "bev_g": {
+        "values": [
+          30.0,
+          35.0,
+          40.0,
+          50.0,
+          60.0
+        ],
+        "EY": [
+          18.68,
+          20.94,
+          22.89,
+          26.08,
+          28.51
+        ],
+        "TDS": [
+          12.45,
+          11.96,
+          11.45,
+          10.43,
+          9.5
+        ],
+        "t_shot": [
+          22.9,
+          26.7,
+          30.5,
+          38.1,
+          45.8
+        ]
+      }
+    },
+    "sensitivity_at_baseline": {
+      "gs": {
+        "EY": -1.878,
+        "TDS": -0.939,
+        "t_shot": -13.529
+      },
+      "P_bar": {
+        "EY": -0.604,
+        "TDS": -0.302,
+        "t_shot": -5.423
+      },
+      "T_C": {
+        "EY": 0.01,
+        "TDS": 0.005,
+        "t_shot": -0.344
+      },
+      "dose_g": {
+        "EY": -0.347,
+        "TDS": 0.397,
+        "t_shot": 1.525
+      },
+      "bev_g": {
+        "EY": 0.343,
+        "TDS": -0.102,
+        "t_shot": 0.763
+      }
+    }
+  },
+  "capsule": {
+    "assumptions": {
+      "gs": 1.7,
+      "dose_g": 5.5,
+      "D_mm": 30.0,
+      "Q_ml_s": 1.5,
+      "bev_g": 40.0,
+      "cov": 0.0
+    },
+    "baseline": {
+      "EY": 29.45,
+      "TDS": 4.05,
+      "t_shot": 26.75,
+      "dP_bar": 27.02,
+      "EY_local_sd": 1.05,
+      "L_mm": 19.49
+    },
+    "TDS_range_over_grind_1.1_to_2.3": [
+      4.36,
+      3.76
+    ],
+    "TDS_range_over_flow_3_to_0.75_ml_s": [
+      3.41,
+      4.6
+    ],
+    "EY_range_over_grind": [
+      31.68,
+      27.36
+    ],
+    "EY_range_over_flow": [
+      24.83,
+      33.46
+    ],
+    "dP_bar_over_grind": [
+      33.3,
+      21.3
+    ],
+    "dP_bar_over_flow": [
+      13.5,
+      54.0
+    ],
+    "diameter_mm": [
+      20.0,
+      25.0,
+      30.0,
+      40.0,
+      50.0
+    ],
+    "diameter_EY": [
+      29.5,
+      29.48,
+      29.45,
+      29.38,
+      29.3
+    ],
+    "diameter_EY_spread": [
+      3.5,
+      3.5,
+      3.5,
+      3.4,
+      3.4
+    ],
+    "diameter_dP_bar": [
+      136.8,
+      56.0,
+      27.0,
+      8.6,
+      3.5
+    ],
+    "dose_g": [
+      4.5,
+      5.0,
+      5.5,
+      6.5,
+      7.5
+    ],
+    "dose_TDS": [
+      3.36,
+      3.71,
+      4.05,
+      4.72,
+      5.37
+    ],
+    "dose_EY": [
+      29.85,
+      29.65,
+      29.45,
+      29.04,
+      28.62
+    ],
+    "cov": [
+      0.0,
+      0.1,
+      0.25,
+      0.5
+    ],
+    "cov_EY": [
+      29.45,
+      29.42,
+      29.28,
+      28.74
+    ],
+    "beverage_g": [
+      25.0,
+      40.0,
+      80.0,
+      110.0
+    ],
+    "beverage_TDS": [
+      5.52,
+      4.05,
+      2.37,
+      1.79
+    ],
+    "beverage_EY": [
+      25.11,
+      29.45,
+      34.49,
+      35.77
+    ]
+  },
+  "animation": {
+    "GS": 1.1,
+    "EY": 21.68,
+    "EY_per_path": [
+      29.8,
+      18.2
+    ],
+    "t_shot": 37.6
+  },
+  "runtime": {
+    "steps_s": {
+      "s01_verification.py": 39.26796102523804,
+      "s02_calibration.py": 30.008835077285767,
+      "s03_heterogeneous_flow.py": 130.0428249835968,
+      "s04_design_study.py": 12.097597122192383,
+      "s05_capsule.py": 13.158567905426025,
+      "s06_animation.py": 61.74053502082825,
+      "build_summary.py": 0.1522502899169922
+    },
+    "total_s": 286.46864104270935
+  }
+}
