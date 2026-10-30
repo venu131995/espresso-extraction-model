@@ -8,9 +8,9 @@ exact solutions and checked against published espresso data.
 
 ## CV bullets (≤ 25 words each, numbers from results/summary.json)
 
-- Built an espresso extraction simulator (flow plus diffusion in two grain sizes). It matches exact solutions, conserves mass to 5e-13 and reproduces a published model within 0.5 points.
+- Built an espresso extraction simulator (flow plus diffusion in two grain sizes); matches exact solutions, conserves mass to 5e-13, reproduces a published model within 0.47 points.
 - Fitted to published espresso data within 0.17 extraction points, and showed that the standard permeability formula overestimates measured flow 121–201 times.
-- Showed that uneven flow does not explain the drop in extraction at fine grinds (0 of 21 cases). The data need 7–25 % of the coffee bed to receive no water.
+- Showed uneven flow cannot explain lower extraction at fine grinds (0 of 21 cases); data imply 7.2–24.9 % of the coffee bed gets no water.
 
 ## Cover-letter sentences
 
